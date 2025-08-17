@@ -1,7 +1,17 @@
+import dotenv from 'dotenv';
 import { GoogleGenAI } from "@google/genai";
 
+dotenv.config();
+
 // This API key is from Gemini Developer API Key, not vertex AI API Key
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "" });
+const apiKey = process.env.GEMINI_API_KEY;
+console.log('Gemini API Key loaded:', apiKey ? 'Yes' : 'No');
+
+if (!apiKey) {
+  throw new Error('GEMINI_API_KEY environment variable is required. Please check your .env file.');
+}
+
+const ai = new GoogleGenAI({ apiKey });
 
 export async function summarizeArticle(text: string): Promise<string> {
     const prompt = `Please summarize the following text concisely while maintaining key points:\n\n${text}`;

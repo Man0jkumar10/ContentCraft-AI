@@ -3,6 +3,7 @@ import { ContentInput } from "@/components/ContentInput";
 import { ContentOutput } from "@/components/ContentOutput";
 import { GeneratedContent } from "@shared/schema";
 import { Sparkles } from "lucide-react";
+import aboutus from "./about"
 
 export default function Home() {
   const [generatedContent, setGeneratedContent] = useState<GeneratedContent | null>(null);
@@ -38,12 +39,11 @@ export default function Home() {
             </div>
             
             <nav className="hidden md:flex items-center space-x-8">
-              <a href="#" className="text-gray-600 hover:text-primary transition-colors">How it works</a>
-              <a href="#" className="text-gray-600 hover:text-primary transition-colors">Pricing</a>
-              <a href="#" className="text-gray-600 hover:text-primary transition-colors">Examples</a>
-              <button className="bg-primary text-white px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors">
+              <a href="/" className="text-gray-600 hover:text-primary transition-colors">Home</a>
+              <a href="/aboutus" className="text-gray-600 hover:text-primary transition-colors">About Me</a>
+              {/* <button className="bg-primary text-white px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors">
                 Sign In
-              </button>
+              </button> */}
             </nav>
             
             <button className="md:hidden" data-testid="mobile-menu-button">
@@ -106,7 +106,7 @@ export default function Home() {
               </p>
             </div>
             
-            <div>
+            {/* <div>
               <h4 className="font-semibold text-gray-900 mb-4">Product</h4>
               <ul className="space-y-2 text-gray-600">
                 <li><a href="#" className="hover:text-primary transition-colors">Features</a></li>
@@ -124,19 +124,19 @@ export default function Home() {
                 <li><a href="#" className="hover:text-primary transition-colors">Privacy Policy</a></li>
                 <li><a href="#" className="hover:text-primary transition-colors">Terms of Service</a></li>
               </ul>
-            </div>
+            </div> */}
           </div>
           
           <div className="border-t border-gray-200 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
-            <p className="text-gray-500 text-sm">© 2024 ContentCraft AI. All rights reserved.</p>
+            <p className="text-gray-500 text-sm">© 2025 Manojkumar B G. All rights reserved.</p>
             <div className="flex items-center space-x-6 mt-4 md:mt-0">
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <i className="fab fa-twitter"></i>
+              <a href="mailto:yourgmail@gmail.com" className="text-gray-400 hover:text-primary transition-colors">
+              <i className="fas fa-envelope"></i>
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+              <a href="https://www.linkedin.com/in/manojkumarx127/" className="text-gray-400 hover:text-primary transition-colors">
                 <i className="fab fa-linkedin-in"></i>
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+              <a href="https://github.com/Man0jkumar10/" className="text-gray-400 hover:text-primary transition-colors">
                 <i className="fab fa-github"></i>
               </a>
             </div>
