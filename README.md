@@ -128,9 +128,5 @@ This application is designed to work on any Node.js hosting platform:
 - **Railway/Render**: Full-stack Node.js hosting
 - **Replit**: Already configured for Replit deployment
 
-## License
-
-MIT License - feel free to use this project for personal or commercial purposes.
-
-Author
+### Author
 Developed by Manojkumar B G – Passionate about building real-time web applications.
