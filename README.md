@@ -131,3 +131,6 @@ This application is designed to work on any Node.js hosting platform:
 ## License
 
 MIT License - feel free to use this project for personal or commercial purposes.
+
+Author
+Developed by Manojkumar B G – Passionate about building real-time web applications.
